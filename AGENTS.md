@@ -6,8 +6,7 @@ or version-ordering module), because it must stay a leaf any mod manager or anal
 
 ## Gate
 
-`gate` is the command. Each override in `.gate.toml` is there because a runner
-cannot resolve that check from PATH. No code is OS-specific; the
+`gate` is the command. No code is OS-specific; the
 `windows-latest` job runs the same tests, and the symlink test skips where symlinks need privilege.
 
 ## Shape
