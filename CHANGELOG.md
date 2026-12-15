@@ -6,6 +6,8 @@ Notable changes to `go-dotnet`. The format follows
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-15
+
 ### Fixed
 
 - The lint script removes the downloaded `actionlint` before running it.
